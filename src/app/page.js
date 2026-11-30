@@ -7,7 +7,7 @@ const PORTFOLIO_DATA = {
   role: "Information Systems Graduate",
   email: "gitaelizza@gmail.com",
   linkedin: "https://www.linkedin.com/in/gitaelizza/",
-  resume: "https://drive.google.com/file/d/198MSe9o-xWoBP91ylKMw5RfcbdHNm20C/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1bcCGmLQIErxCANn4L9arD39XIhh4FlNh/view?usp=sharing",
 
   shortAbout:
     "An Information Systems graduate who enjoys learning how things work and finding ways to make them better. With a mix of technical and business experience, I'm always open to new challenges.",
@@ -22,7 +22,7 @@ const PORTFOLIO_DATA = {
     gpa: "3.67 / 4.00",
     honors: "Cum Laude",
     thesisTitle:
-      "Analysis Of The Effect Of Barriers On Loyalty and E-WOM In Online Food Delivery (OFD) Services Using Partial Least Squares-Structural Equation Modeling.",
+      "Analysis of the Effect of Barriers on Loyalty and E-WOM in Online Food Delivery (OFD) Services Using Partial Least Squares-Structural Equation Modeling.",
   },
 
   trainings: [
@@ -111,11 +111,11 @@ const PORTFOLIO_DATA = {
       },
       {
         group: "Programming & Frameworks",
-        items: ["JavaScript",  "PHP", "Laravel", "Next.js"],
+        items: ["JavaScript",  "PHP", "Laravel", "Next.js", "HTML", "CSS"],
       },
       {
         group: "System Analysis & Documentation",
-        items: ["Software Requirements Specification (SRS)",  "Business Requirements Document (BRD)", "UML (Use Case, Robustness, Sequence, Class Diagram)", "Business Process Modeling", "Functional Specification Document (FSD)", "Software Critical Design Review Document"],
+        items: ["Software Requirements Specification (SRS)",  "Business Requirements Document (BRD)", "UML (Use Case, Robustness, Sequence, Class Diagram)", "Business Process Modeling", "Functional Specification Document (FSD)", "Software Critical Design Review Document", "UI/UX Prototyping (Figma)", "Task Management (Trello)"],
       },
     ],
     languages: [
@@ -422,7 +422,7 @@ const PORTFOLIO_DATA = {
         "Interviewed users to understand their perspectives, needs, and pain points, and translated the findings into empathy maps, user insights, Point of View (POV), and How Might We (HMW) statements.",
         "Defined the target market using TAM/SAM/SOM analysis and determined six core features based on user needs.",
         "Created low-fidelity and high-fidelity designs, and built an interactive prototype in Figma.",
-        "Ran usability testing with 5 users to evaluate the prototype and identify areas for improvement.",
+        "Conducted usability testing with 5 users and 5 developers to evaluate the prototype, comparing user task completion times against developer benchmarks to identify areas for improvement",
       ],
     },
     {
@@ -438,7 +438,7 @@ const PORTFOLIO_DATA = {
       driveDocUrl: "https://drive.google.com/drive/folders/1YBKSXbLlYVSp6pww44_hrCGYnSnfyyVB?usp=drive_link",
       contributions: [
         "Developed an ETL process in Pentaho to extract admission data of 1,000 applicants and load it into the database.",
-        "Structured the database in MySQL using DBeaver to prepare the data for dashboard development.",
+        "Structured the database using DBeaver to prepare the data for dashboard development.",
         "Created an interactive Power BI dashboard presenting applicant volume, acceptance results, academic performance, and demographic distributions.",
       ],
     },
