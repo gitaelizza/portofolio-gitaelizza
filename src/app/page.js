@@ -288,6 +288,22 @@ const PORTFOLIO_DATA = {
     {
       id: "org-3",
       
+      documentation: [""],
+      organization: "Ini Lho ITS 2024 - Forum Daerah",
+      period: "Nov 2023 - Feb 2024",
+      role: "Project Officer",
+      description:
+        "Led a 30+ member committee as Project Officer for ILITS Forda Bangkalan, organizing an outreach program to introduce Institut Teknologi Sepuluh Nopember (ITS) and provide university admission information to 500+ high school students. Coordinated with the central committee, local schools, and ITS alumni to ensure effective event planning, stakeholder collaboration, and smooth execution.",
+      certificates: [
+        {
+          title: "Certificate — Project Officer, ILITS FORDA",
+          image: "",
+        },
+      ],
+      },
+    {
+      id: "org-4",
+      
       documentation: ["/images/pasjung1.jpeg", "/images/pasjung2.jpeg"],
       organization: "Pasar Juang",
       period: "Sep 2023 - Nov 2023",
@@ -302,7 +318,7 @@ const PORTFOLIO_DATA = {
       ],
       },
     {
-      id: "org-4",
+      id: "org-5",
       
       documentation: ["/images/ise2.jpeg", "/images/ise3.jpeg"],
       organization: "ISE! ITS 2023",
@@ -318,7 +334,7 @@ const PORTFOLIO_DATA = {
       ],
       },
     {
-      id: "org-5",
+      id: "org-6",
       
       documentation: ["/images/gerigi1.jpeg", "/images/gerigi2.jpeg"],
       organization: "GERIGI 2023",
@@ -334,10 +350,10 @@ const PORTFOLIO_DATA = {
       ],
       },
     {
-      id: "org-6",
+      id: "org-7",
       
       documentation: ["/images/ilits1.jpeg", "/images/ilits2.jpeg"],
-      organization: "Ini Lho ITS",
+      organization: "Ini Lho ITS 2023",
       period: "Oct 2022 - Feb 2023",
       role: "Staff of Data Management",
       description:
