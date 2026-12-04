@@ -288,7 +288,7 @@ const PORTFOLIO_DATA = {
     {
       id: "org-3",
       
-      documentation: [""],
+      documentation: ["/images/dokum forda.jpg"],
       organization: "Ini Lho ITS 2024 - Forum Daerah",
       period: "Nov 2023 - Feb 2024",
       role: "Project Officer",
@@ -297,7 +297,7 @@ const PORTFOLIO_DATA = {
       certificates: [
         {
           title: "Certificate — Project Officer, ILITS FORDA",
-          image: "",
+          image: "/images/sertif forda.png",
         },
       ],
       },
@@ -305,7 +305,7 @@ const PORTFOLIO_DATA = {
       id: "org-4",
       
       documentation: ["/images/pasjung1.jpeg", "/images/pasjung2.jpeg"],
-      organization: "Pasar Juang",
+      organization: "Pasar Juang ITS",
       period: "Sep 2023 - Nov 2023",
       role: "Expert Staff of Data Management",
       description:
